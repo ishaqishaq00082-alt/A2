@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ishaq Ishaq | Home</title>
+  <link rel="icon" href="Assets/Favicon.png">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .card {
+      padding: 18px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    img, video, audio {
+      max-width: 100%;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #555;
+      padding: 8px;
+      text-align: left;
+    }
+
+    button {
+      padding: 8px 12px;
+      margin: 5px 8px 5px 0;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 8px;
+      width: 260px;
+      max-width: 100%;
+    }
+
+    body.theme-blue {
+      background-color: #eef4ff;
+      color: #10213a;
+    }
+
+    body.theme-blue header,
+    body.theme-blue footer {
+      background-color: #cfe0ff;
+    }
+
+    body.theme-blue .card {
+      background-color: #ffffff;
+    }
+
+    body.theme-blue a {
+      color: #10213a;
+    }
+
+    body.theme-light {
+      background-color: #fffaf0;
+      color: #3b2a1a;
+    }
+
+    body.theme-light header,
+    body.theme-light footer {
+      background-color: #f7e4c7;
+    }
+
+    body.theme-light .card {
+      background-color: #ffffff;
+    }
+
+    body.theme-light a {
+      color: #3b2a1a;
+    }
+
+    body.theme-dark {
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+    }
+
+    body.theme-dark header,
+    body.theme-dark footer {
+      background-color: #333333;
+    }
+
+    body.theme-dark .card {
+      background-color: #2a2a2a;
+    }
+
+    body.theme-dark a {
+      color: #f5f5f5;
+    }
+  </style>
+</head>
+
+<body class="theme-blue">
+  <header>
+    <h1>Ishaq Ishaq</h1>
+    <p>Computer Science Student | Dalhousie University</p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects & Media</a>
+    </nav>
+
+    <div>
+      <button onclick="setBlueTheme()">Ocean</button>
+      <button onclick="setLightTheme()">Warm</button>
+      <button onclick="setDarkTheme()">Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        Welcome to my website. I am a Computer Science student at Dalhousie University
+        with a strong interest in learning through hands-on practice, problem solving,
+        and building small projects that improve my technical skills.
+      </p>
+
+      <p>
+        I am currently developing my skills in HTML, CSS, JavaScript, Python, and Java.
+        My goal is to keep improving through consistent practice while building work that
+        is clear, organized, and useful.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>
+        Before exploring the rest of the site, visitors can open a short welcome message.
+      </p>
+      <button onclick="showWelcomeMessage()">Open Welcome Message</button>
+    </section>
+
+    <section class="card">
+      <h2>Greeting for Today</h2>
+      <p>
+        This section displays a short greeting based on the current time of day.
+      </p>
+      <button onclick="showTimeGreeting()">Show Greeting</button>
+      <p id="greetingResult">A greeting will appear here.</p>
+    </section>
+
+    <section class="card">
+      <h2>Personal Greeting</h2>
+      <p>
+        Enter your name below to see a personalized message.
+      </p>
+      <input
+        type="text"
+        id="nameInput"
+        onkeyup="updatePreview()"
+        placeholder="Enter your name"
+      >
+      <p id="previewText">Your personalized greeting will appear here.</p>
+    </section>
+
+    <section class="card">
+      <h2>Dalhousie</h2>
+      <img src="Assets/dal.jpg" alt="Dalhousie University campus photo" width="600">
+    
+    </section>
+
+    <section class="card">
+      <h2>Quick Facts</h2>
+      <table>
+        <caption>A few details about me</caption>
+        <tr>
+          <th>Topic</th>
+          <th>Info</th>
+        </tr>
+        <tr>
+          <td>Program</td>
+          <td>Computer Science</td>
+        </tr>
+        <tr>
+          <td>Languages</td>
+          <td>Python, Java, HTML, CSS, JavaScript</td>
+        </tr>
+        <tr>
+          <td>Focus</td>
+          <td>Learning through building, testing, and improving</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ishaq Ishaq</p>
+  </footer>
+
+  <script>
+    function showWelcomeMessage() {
+      alert("Welcome to my portfolio website. Thanks for visiting.");
+    }
+
+    function showTimeGreeting() {
+      const hour = new Date().getHours();
+      const result = document.getElementById("greetingResult");
+
+      if (hour < 12) {
+        result.textContent = "Good morning. Welcome, and thanks for visiting my website.";
+      } else if (hour < 18) {
+        result.textContent = "Good afternoon. I hope you enjoy exploring my website.";
+      } else {
+        result.textContent = "Good evening. Thank you for taking the time to visit my website.";
+      }
+    }
+
+    function updatePreview() {
+      const userName = document.getElementById("nameInput").value;
+      const preview = document.getElementById("previewText");
+
+      if (userName === "") {
+        preview.textContent = "Your personalized greeting will appear here.";
+      } else {
+        preview.textContent = "Welcome, " + userName + ". It is great to have you here.";
+      }
+    }
+
+    function setBlueTheme() {
+      document.body.className = "theme-blue";
+    }
+
+    function setLightTheme() {
+      document.body.className = "theme-light";
+    }
+
+    function setDarkTheme() {
+      document.body.className = "theme-dark";
+    }
+  </script>
+</body>
+</html>

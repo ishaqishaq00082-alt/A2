@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ishaq Ishaq | Experience</title>
+  <link rel="icon" href="Assets/Favicon.png">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .card {
+      padding: 18px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    button {
+      padding: 8px 12px;
+      margin: 5px 8px 5px 0;
+      cursor: pointer;
+    }
+
+    body.theme-blue {
+      background-color: #eef4ff;
+      color: #10213a;
+    }
+
+    body.theme-blue header,
+    body.theme-blue footer {
+      background-color: #cfe0ff;
+    }
+
+    body.theme-blue .card {
+      background-color: #ffffff;
+    }
+
+    body.theme-blue a {
+      color: #10213a;
+    }
+
+    body.theme-light {
+      background-color: #fffaf0;
+      color: #3b2a1a;
+    }
+
+    body.theme-light header,
+    body.theme-light footer {
+      background-color: #f7e4c7;
+    }
+
+    body.theme-light .card {
+      background-color: #ffffff;
+    }
+
+    body.theme-light a {
+      color: #3b2a1a;
+    }
+
+    body.theme-dark {
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+    }
+
+    body.theme-dark header,
+    body.theme-dark footer {
+      background-color: #333333;
+    }
+
+    body.theme-dark .card {
+      background-color: #2a2a2a;
+    }
+
+    body.theme-dark a {
+      color: #f5f5f5;
+    }
+  </style>
+</head>
+
+<body class="theme-blue">
+  <header>
+    <h1>Experience</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects & Media</a>
+    </nav>
+
+    <div>
+      <button onclick="setBlueTheme()">Ocean</button>
+      <button onclick="setLightTheme()">Warm</button>
+      <button onclick="setDarkTheme()">Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Current Focus</h2>
+      <p>
+        I am currently building a strong foundation in Computer Science through coursework,
+        hands-on coding practice, and small web development projects. I learn best by
+        creating working versions, testing them carefully, and improving them step by step.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Skills in Development</h2>
+      <ul>
+        <li><strong>Python:</strong> problem solving, logic, and writing clear solutions.</li>
+        <li><strong>Java:</strong> classes, methods, structure, and debugging.</li>
+        <li><strong>Web Development:</strong> HTML, CSS, page layout, and JavaScript basics.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Approach to Learning</h2>
+      <ol>
+        <li>Build a simple version that works first.</li>
+        <li>Add features one step at a time.</li>
+        <li>Keep files organized and clearly named.</li>
+        <li>Test in the browser and fix errors early.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Development Gallery</h2>
+      <p>
+        These screenshots show part of my website development process and the work behind this project.
+      </p>
+
+      <img src="Assets/Site.png" alt="Screenshot of website in early development" width="600">
+      <br><br>
+      <img src="Assets/MyCODE.png" alt="Screenshot of HTML code in early development" width="600">
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ishaq Ishaq</p>
+  </footer>
+
+  <script>
+    function setBlueTheme() {
+      document.body.className = "theme-blue";
+    }
+
+    function setLightTheme() {
+      document.body.className = "theme-light";
+    }
+
+    function setDarkTheme() {
+      document.body.className = "theme-dark";
+    }
+  </script>
+</body>
+</html>
